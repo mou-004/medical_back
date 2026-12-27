@@ -115,7 +115,6 @@ const A = model('Appointment', {
     paymentStatus: String,
     amount: Number
 });
-
 const R = model('Review', {
     patientId: String,
     doctorId: String,
