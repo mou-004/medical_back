@@ -126,7 +126,6 @@ const P = model('Payment', {
     },
     paymentDate: Date
 });
-
 const X = model('Prescription', {
     doctorId: String,
     patientId: String,
