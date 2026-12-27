@@ -36,7 +36,6 @@ const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
 if (process.env.DNS_SERVERS) {
     dns.setServers(process.env.DNS_SERVERS.split(','));
 }
-
 await mongoose.connect(process.env.MONGODB_URI);
 
 console.log('MongoDB connected successfully');
