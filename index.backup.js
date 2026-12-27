@@ -8,7 +8,6 @@ import jwt from 'jsonwebtoken';
 import Stripe from 'stripe';
 import { readFileSync } from 'node:fs';
 import dns from 'node:dns';
-
 const app = express();
 const PORT = process.env.PORT || 5000;
 
