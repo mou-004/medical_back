@@ -614,7 +614,6 @@ app.patch(
         res.json(result);
     })
 );
-
 app.post(
     '/appointments',
     role('patient'),
